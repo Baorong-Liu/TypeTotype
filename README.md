@@ -1,3 +1,5 @@
+
+
 # TypeTotype
 Change the target detection dataset type to another type
 
@@ -26,6 +28,8 @@ ensure those package: opencv-python, json, xml, numpy installed in your environm
 ② then you can run this command line under the Type2Type directory
 
 `python main.py --img_path [your path] --mode [your mode] --label_path [your label path] --save_path [your save path]`
+
+For COCO input or COCO output, the corresponding path should be a `.json` file path, not a directory.
 
 
 ### NOTES:
